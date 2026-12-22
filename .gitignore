@@ -1,0 +1,29 @@
+# Dados do time (cadastros, prints, locks, servidores reais)
+mapa_dados.db
+imagens/
+Imagens/
+.locks/
+bancos.json
+pasta_dados.txt
+logo.png
+*.ico
+
+# Credenciais e preferências (normalmente ficam em %APPDATA%, mas nunca no git)
+conexoes.json
+chave.key
+estado.json
+*.log
+
+# Pasta de exemplo gerada pelo gerar_exemplo.py
+exemplo/
+
+# Build
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
