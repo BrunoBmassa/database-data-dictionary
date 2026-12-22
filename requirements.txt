@@ -1,0 +1,7 @@
+pymysql
+pyodbc
+cryptography
+pillow
+psutil
+# para rodar os testes
+pytest

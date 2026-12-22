@@ -1,0 +1,23 @@
+{
+  "cobranca": {
+    "tipo": "mysql",
+    "host": "mysql.exemplo.local",
+    "porta": 3306,
+    "banco": "cobranca",
+    "auth_windows": false
+  },
+  "juridico": {
+    "tipo": "mysql",
+    "host": "mysql.exemplo.local",
+    "porta": 3306,
+    "banco": "juridico",
+    "auth_windows": false
+  },
+  "telefonia": {
+    "tipo": "sqlserver",
+    "host": "sqlserver.exemplo.local",
+    "porta": 1433,
+    "banco": "telefonia",
+    "auth_windows": true
+  }
+}
