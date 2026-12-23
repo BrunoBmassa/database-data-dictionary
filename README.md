@@ -2,6 +2,10 @@
 
 > **EN:** Python + Tkinter desktop app that documents, column by column, where each database field appears on the system's screen — a screenshot with the field highlighted and a note per column, searchable and shared by the team.
 
+![Coluna `contratos_tb.dias_atraso` documentada: print da tela com o campo destacado, observação e busca pelas colunas já documentadas.](docs/app.png)
+<sub>Coluna `contratos_tb.dias_atraso` documentada: print da tela com o campo destacado, observação e busca pelas colunas já documentadas.</sub>
+
+
 Aplicativo de desktop (Python + Tkinter) que documenta, coluna a coluna, **onde cada campo do banco aparece na tela do sistema**: um print com o campo destacado e uma observação por coluna, consultáveis por busca e compartilhados pelo time.
 
 > Versão anonimizada para portfólio. Servidores, nomes de bancos, logos e cadastros reais foram trocados por exemplos fictícios.
